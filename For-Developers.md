@@ -68,6 +68,7 @@ class YourModClass extends PolyMod {
 export let polyMod = new YourModClass();
 ```
 
+
 This is the most basic form of a mod, literally doing nothing but showing up in the mod list. A few things to note:
 - `<target>` *(in the PolyModLoader import)* should be replaced with your mod's target PolyTrack version.
 - **The export *has* to be named polyMod.**
@@ -140,3 +141,5 @@ If you wanted to access `yD(this, iD, "f")` and `yD(this, rD, "f")`, then `acces
 Their values are then added at the end of the function's arguments. If then function you are mixing into takes arguments `(e, t, n)` and you are accessing `yD(this, iD, "f")`, then your `func` argument would start off as `(e, t, n, f, iD) => {}` or `function(e, t, n, iD) {}`. 
 
 Note that the values of accessors are purely positional and that the names added at the end of your function are yours to choose. 
+
+Registering mixins for `simulation_worker.bundle.js` works the exact same way, but uses `registerSimWorkerClassMixin` and `registerSimWorkerFuncMixin`.
