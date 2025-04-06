@@ -68,7 +68,6 @@ class YourModClass extends PolyMod {
 export let polyMod = new YourModClass();
 ```
 
-
 This is the most basic form of a mod, literally doing nothing but showing up in the mod list. A few things to note:
 - `<target>` *(in the PolyModLoader import)* should be replaced with your mod's target PolyTrack version.
 - **The export *has* to be named polyMod.**
@@ -77,6 +76,8 @@ This is the most basic form of a mod, literally doing nothing but showing up in 
 All of your code will originate from different `init()` functions.
 
 Feel free to define functions outside of your class, but **NO CODE SHOULD RUN OUTSIDE OF YOUR CLASS.**
+
+### If your mod modifies game physics, please include `this.touchingPhysics = true;` somewhere in your init functions.
 
 There are a few different `init` methods your mod can implement:
 - `init(polyModLoader)`: Gets called *before* PolyTrack initializes but *after* everything gets defined in `main.bundle.js`. Ideal for defining mixins *(More on those later)*. This init method also gets called with an instance of the PolyModLoader. It is suggested to store it for future use like shown later.
@@ -143,3 +144,8 @@ Their values are then added at the end of the function's arguments. If then func
 Note that the values of accessors are purely positional and that the names added at the end of your function are yours to choose. 
 
 Registering mixins for `simulation_worker.bundle.js` works the exact same way, but uses `registerSimWorkerClassMixin` and `registerSimWorkerFuncMixin`.
+
+## Other interesting functions
+
+`PolyModLoader.getMod(modId)`: Gets the PolyMod object of a mod with the provided ID.
+`PolyModLoader.getallMods()`: returns a list of PolyMod objects of every mod, loaded and unloaded.
