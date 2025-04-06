@@ -5,7 +5,7 @@ The basic file structure of a mod looks like this: *(although this is two mods)*
 
 ![{16355BFE-B6EB-4274-9BE5-F19994FB3D21}](https://github.com/user-attachments/assets/44b44c62-5b09-4322-9761-d03b4f678139)
 
-**mod2** is the root directory of your mod, a link to this file is what should be given to users.
+**mod2** is the root directory of a mod *(the name can be whatever)*, a link to this file is what should be given to users.
 The folders underneath the mod's root are versions of the mod.
 
 `latest.json` is a file that indicates what is the latest version of your mod that supports a certain PolyTrack version, like this:
@@ -75,5 +75,9 @@ This is the most basic form of a mod, literally doing nothing but showing up in 
 ## The Init Functions
 All of your code will originate from different `init()` functions.
 
-Feel free to define functions outside of your class, but
-**NO CODE SHOULD RUN OUTSIDE OF YOUR CLASS.**
+Feel free to define functions outside of your class, but **NO CODE SHOULD RUN OUTSIDE OF YOUR CLASS.**
+
+There are a few different `init` methods your mod can implement:
+- `init(polyModLoader)`: Gets called *before* PolyPrack initializes but *after* everything gets defined in `main.bundle.js`. Ideal for defining mixins *(More on those later)*. This init method also gets called with an instance of the PolyModLoader. It is suggested to store it for future use like shown later.
+- `postInit()`: Gets called after PolyTrack fully initializes, when the loading screen fades out.
+- `simInit()`: Gets called right after `simulation_worker.bundle.js` gets created. Ideal for registering simulation worker mixins.
