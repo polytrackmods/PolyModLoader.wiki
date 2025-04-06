@@ -81,3 +81,15 @@ There are a few different `init` methods your mod can implement:
 - `init(polyModLoader)`: Gets called *before* PolyTrack initializes but *after* everything gets defined in `main.bundle.js`. Ideal for defining mixins *(More on those later)*. This init method also gets called with an instance of the PolyModLoader. It is suggested to store it for future use like shown later.
 - `postInit()`: Gets called after PolyTrack fully initializes, when the loading screen fades out.
 - `simInit()`: Gets called right after `simulation_worker.bundle.js` gets created, and right before mixins are sent to said worker. Ideal for registering simulation worker mixins.
+- `dependencyInit(modDependency)`: Gets called after a dependency gets initiated, `modDependency` being the PolyMod object of the dependency. More on how this works later.
+
+An example use case of `init()`:
+```js
+class YourModClass extends PolyMod {
+    init = function(polyModLoader) {
+        this.modPmlInstance = polyModLoader; // What I suggested earlier to keep a reference to the instance of PolyModLoader
+        // Register mixins and stuff
+    }
+}
+```
+Only `init()` comes with an instance of PolyModLoader, so make sure to not lose it.
