@@ -23,7 +23,7 @@ Inside an individual version's root directory, a `manifest.json` should be prese
         "name": "Example Mod",
         "id": "examplemod",
         "author": "Example Man",
-        "target": "0.5.0-beta5",
+        "target": ["0.5.0-beta5"],
         "main": "main.mod.js"
     },
     "dependencies": {}
@@ -34,7 +34,7 @@ Inside an individual version's root directory, a `manifest.json` should be prese
 - **name**: The fancy display name of your mod.
 - **id**: A unique identifier that is used to identify your mod amongst others and therefore needs to be as unambiguous as possible.
 - **author**: The author of your mod (you).
-- **target**: The target version of PolyTrack for this version of your mod. *This should match the version in `latest.json` that this version is pointed to if any.*
+- **target**: A list of the target versions of PolyTrack for this version of your mod. *One of those should match the version in `latest.json` that this version is pointed to if any.*
 - **main**: The main entry point of your mod, should point to a JavaScript file exporting a variable named `polyMod` that is an instance of a class extending PolyMod, but more on that later.
 - **dependencies**: This is where you add your dependencies in the following format:
 ```json
@@ -93,3 +93,26 @@ class YourModClass extends PolyMod {
 }
 ```
 Only `init()` comes with an instance of PolyModLoader, so make sure to not lose it.
+
+## Dependencies
+
+As I said before, dependencies get added to your `manifest.json` in this format: 
+```json
+"dependencies": {
+    {
+        "id": "examplemod",
+        "version": "1.0.0"
+    },
+    {
+        "id": "anothermodid",
+        "version": "0.6.4"
+    }
+}
+```
+
+Upon any of those dependencies getting initialized *(the regular`init()`)*, PolyModLoader will call your mod's `dependencyInit(modDependency)` with the instance of the mod that just got initialized.
+
+It is very important that nothing happens with your dependency outside of the `dependencyInit()` (like in your regular `init()`) since there is no guarantee on which one will be ran first.
+
+## Mixins
+
