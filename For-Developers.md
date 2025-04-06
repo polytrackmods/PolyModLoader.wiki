@@ -116,3 +116,27 @@ It is very important that nothing happens with your dependency outside of the `d
 
 ## Mixins
 
+There are three different types of mixins represented as `MixinType`:
+- HEAD: Code gets inserted at the top of the function.
+- TAIL: Code gets inserted at the bottom of the function. (You have to handle the return value if necessary)
+- OVERRIDE: Function gets completely replaced by code. (You have to handle the return value if necessary)
+
+### The methods themselves:
+There are two methods for mixins in `main.bundle.js`:
+```js
+polyModLoader.registerClassMixin(scope, path, mixinType, accessors, func);
+polyModLoader.registerFuncMixin(path, mixinType, accessors, func);
+```
+The difference between the two of them is that one of them takes a scope,for example `SomeClass.prototype`, and a path, `someFunction`. This example would mix into the function `SomeClass.prototype.someFunction`.
+
+If the declaration for `someFunction` was outside of a class, you would just call registerFuncMixin with the path of `someFunction`.
+
+`MixinType` is the mixin type like I described above, and `func` is a function with either `() => {}` or `function() {}`.
+
+`accessors` isn't that straightforward. If you are mixing in a function and want to access one of those pesky private fields, this is very important. `accessors` is a list of objects you want to access within the scope of the function you are mixing into.
+
+If you wanted to access `yD(this, iD, "f")` and `yD(this, rD, "f")`, then `accessors` would be `['yD(this, iD, "f")', 'yD(this, rD, "f")\']`.
+
+Their values are then added at the end of the function's arguments. If then function you are mixing into takes arguments `(e, t, n)` and you are accessing `yD(this, iD, "f")`, then your `func` argument would start off as `(e, t, n, f, iD) => {}` or `function(e, t, n, iD) {}`. 
+
+Note that the values of accessors are purely positional and that the names added at the end of your function are yours to choose. 
