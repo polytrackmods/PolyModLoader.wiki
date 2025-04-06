@@ -78,6 +78,6 @@ All of your code will originate from different `init()` functions.
 Feel free to define functions outside of your class, but **NO CODE SHOULD RUN OUTSIDE OF YOUR CLASS.**
 
 There are a few different `init` methods your mod can implement:
-- `init(polyModLoader)`: Gets called *before* PolyPrack initializes but *after* everything gets defined in `main.bundle.js`. Ideal for defining mixins *(More on those later)*. This init method also gets called with an instance of the PolyModLoader. It is suggested to store it for future use like shown later.
+- `init(polyModLoader)`: Gets called *before* PolyTrack initializes but *after* everything gets defined in `main.bundle.js`. Ideal for defining mixins *(More on those later)*. This init method also gets called with an instance of the PolyModLoader. It is suggested to store it for future use like shown later.
 - `postInit()`: Gets called after PolyTrack fully initializes, when the loading screen fades out.
 - `simInit()`: Gets called right after `simulation_worker.bundle.js` gets created. Ideal for registering simulation worker mixins.
