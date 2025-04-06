@@ -1,0 +1,32 @@
+### This page covers how to use mods with the PolyModLoader.
+
+The PolyModLoader itself is intentionally made very barebones, doing literally nothing by itself. Therefore, most of these features are actually part of a separete mod called PMLCore.
+
+## Interface
+
+### The modified home menu:
+![{7CD1A314-9A99-4E8F-A051-BBF6667DF4D5}](https://github.com/user-attachments/assets/0ae8663f-d4fa-478b-b422-65b6e87842c4)
+
+PMLCore adds a new button to the home screen for **Mods**. Clicking this button will open another screen Where you can add mods, remove mods, load mods, unload mods, and change priority.
+
+![{2BF84790-C3F7-42E4-B62A-8F2AB4F44A56}](https://github.com/user-attachments/assets/74266152-634d-4fe1-9f6c-29cc26dc8919)
+
+Some buttons are grayed out since there is no mod selected. To select a mod, you just have to click it once, and the appropriate options enable themselves.
+
+The **Add** and **Remove** buttons do what you would expect them to, they are used to add and remove mods from your game. It is important to know that having a mod added doesn't mean it will do anything. For that, it has to be loaded using the **Load** button. The **Unload** button does the opposite of the load button, bringing the selected mod's state back into "Available".
+
+_Note: the PMLCore mod has some protections in place to make it extremely hard to accidentally unload._
+
+The arrow buttons are a little special. They move the selected mod up and down the list, changing its priority. Priority matters a lot for technical reasons. A general rule is whichever mod makes the biggest changes should be higher up.
+
+Now, you might have skipped everything past the **Add** button and gotten to this without knowing what anytihng means:
+![{E0D2036F-0B53-4C51-B307-98700F8347D4}](https://github.com/user-attachments/assets/9ae22c64-300f-40d7-9302-54ca859cdd5d)
+
+The mod URL, most likely supplied by whoever's mod you are trying to install, points to the root directory of a mod.
+
+The mod version is the version of the mod you are trying to install, by default *latest*.
+Latest will get the latest version of that mod for the version of PolyTrack you are playing, as PolyModLoader supports multiple versions at once.
+
+The **Auto update** dictates if PolyModLoader should always get the latest version, or only get the current latest and stay with that version. This setting is ignored if "latest" is not selected for the version.
+
+Back into our mod list screen, **Apply** just reloads the page as that is necessary for new / modified mods to initialize properly.
