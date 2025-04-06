@@ -1,0 +1,3 @@
+Welcome to the PolyModLoader wiki!
+
+This wiki covers how to use and make mods for PolyTrack using the PolyModLoader.
