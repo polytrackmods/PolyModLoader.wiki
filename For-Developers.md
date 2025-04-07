@@ -147,5 +147,5 @@ Registering mixins for `simulation_worker.bundle.js` works the exact same way, b
 
 ## Other interesting functions
 
-`PolyModLoader.getMod(modId)`: Gets the PolyMod object of a mod with the provided ID.
-`PolyModLoader.getallMods()`: returns a list of PolyMod objects of every mod, loaded and unloaded.
+- `PolyModLoader.getMod(modId)`: Gets the PolyMod object of a mod with the provided ID.
+- `PolyModLoader.getallMods()`: returns a list of PolyMod objects of every mod, loaded and unloaded.
