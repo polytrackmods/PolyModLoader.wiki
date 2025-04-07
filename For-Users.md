@@ -17,6 +17,12 @@ The **Add** and **Remove** buttons do what you would expect them to, they are us
 
 _Note: the PMLCore mod has some protections in place to make it extremely hard to accidentally unload._
 
+Each mod will have this little button on its top right:
+
+![{07F54468-D732-45A2-B737-54D1C293A2D9}](https://github.com/user-attachments/assets/3ba8203b-b002-4e72-9514-e00f6c3152cd)
+
+Once clicked, it will either open a screen designed by the developer of the mod showing information about the mod, or it will kick you out telling you that this mod doesn't have a description file.
+
 The arrow buttons are a little special. They move the selected mod up and down the list, changing its priority. Priority matters a lot for technical reasons. A general rule is whichever mod makes the biggest changes should be higher up.
 
 Now, you might have skipped everything past the **Add** button and gotten to this without knowing what anytihng means:
