@@ -119,9 +119,10 @@ It is very important that nothing happens with your dependency outside of the `d
 ## Mixins
 
 There are three different types of mixins represented as `MixinType`:
-- HEAD: Code gets inserted at the top of the function.
-- TAIL: Code gets inserted at the bottom of the function. (You have to handle the return value if necessary)
-- OVERRIDE: Function gets completely replaced by code. (You have to handle the return value if necessary)
+- `HEAD`: Code gets inserted at the top of the function.
+- `TAIL`: Code gets inserted at the bottom of the function. (You have to handle the return value if necessary)
+- `OVERRIDE`: Function gets completely replaced by code. (You have to handle the return value if necessary)
+- `INSERT`: Code gets inserted after a given token. **This one works differently, please look below.**
 
 ### The methods themselves:
 There are two methods for mixins in `main.bundle.js`:
@@ -143,9 +144,15 @@ Their values are then added at the end of the function's arguments. If then func
 
 Note that the values of accessors are purely positional and that the names added at the end of your function are yours to choose. 
 
+### For MixinType.INSERT
+Since it's really just inserting your code into the function, there's no need for `accessors`. From this point onwards, consider `accessors` as `token` instead.
+
+`MixinType.INSERT` inserts the code you write in `func` right after the `token` *(reminder that it takes the position of `accessors`)* in the function that you are trying to override.
+
 Registering mixins for `simulation_worker.bundle.js` works the exact same way, but uses `registerSimWorkerClassMixin` and `registerSimWorkerFuncMixin`.
 
 ## Other interesting functions
 
 - `PolyModLoader.getMod(modId)`: Gets the PolyMod object of a mod with the provided ID.
 - `PolyModLoader.getallMods()`: returns a list of PolyMod objects of every mod, loaded and unloaded.
+- `PolyModLoader.getFromPolyTrack(string)`: Just runs eval in PolyTrack's main score with the string provided.
