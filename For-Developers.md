@@ -58,7 +58,8 @@ Even more optionally, you can have an HTML file called `description.html` that g
 
 Your main mod file *(as pointed by the `main` entry of your `manifest.json`)* would look like this:
 ```js
-import { PolyMod } from "https://cdn.jsdelivr.net/gh/0rangy/PolyModLoader@<target>/PolyModLoader.js";
+import { PolyMod } from "https://cdn.jsdelivr.net/gh/0rangy/PolyModLoader@<target>/PolyModLoader.js"; // using jsdelivr, most reliable
+import { PolyMod } from "https://musical-shortbread-3e3554.netlify.app/PolyModLoader.js" // 0.5.0, but most updated
 
 class YourModClass extends PolyMod {
     
