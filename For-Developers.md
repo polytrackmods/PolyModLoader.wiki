@@ -23,7 +23,7 @@ Inside an individual version's root directory, a `manifest.json` should be prese
         "name": "Example Mod",
         "id": "examplemod",
         "author": "Example Man",
-        "target": ["0.5.0-beta5"],
+        "targets": ["0.5.0-beta5"],
         "main": "main.mod.js"
     },
     "dependencies": {}
