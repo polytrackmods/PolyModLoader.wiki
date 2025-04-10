@@ -67,6 +67,8 @@ class YourModClass extends PolyMod {
 export let polyMod = new YourModClass();
 ```
 
+
+
 This is the most basic form of a mod, literally doing nothing but showing up in the mod list. A few things to note:
 - `<target>` *(in the PolyModLoader import)* should be replaced with your mod's target PolyTrack version.
 - **The export *has* to be named polyMod.**
@@ -122,6 +124,8 @@ There are three different types of mixins represented as `MixinType`:
 - `TAIL`: Code gets inserted at the bottom of the function. (You have to handle the return value if necessary)
 - `OVERRIDE`: Function gets completely replaced by code. (You have to handle the return value if necessary)
 - `INSERT`: Code gets inserted after a given token. **This one works differently, please look below.**
+
+To use mixins, you'll have to import `MixinType` from `PolyModLoader.js`.
 
 ### The methods themselves:
 There are two methods for mixins in `main.bundle.js`:
