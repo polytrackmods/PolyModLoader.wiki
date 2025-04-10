@@ -58,7 +58,7 @@ Even more optionally, you can have an HTML file called `description.html` that g
 
 Your main mod file *(as pointed by the `main` entry of your `manifest.json`)* would look like this:
 ```js
-import { PolyMod } from "https://pml.orang.cfd/0rangy/PolyModLoader/<target>/PolyModLoader.js";
+import { PolyMod } from "https://pml.orangy.cfd/0rangy/PolyModLoader/<target>/PolyModLoader.js";
 class YourModClass extends PolyMod {
     
 }
