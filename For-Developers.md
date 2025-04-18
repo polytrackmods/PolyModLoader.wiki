@@ -101,7 +101,7 @@ Only `init()` comes with an instance of PolyModLoader, so make sure to not lose 
 
 As I said before, dependencies get added to your `manifest.json` in this format: 
 ```json
-"dependencies": {
+"dependencies": [
     {
         "id": "examplemod",
         "version": "1.0.0"
@@ -110,7 +110,7 @@ As I said before, dependencies get added to your `manifest.json` in this format:
         "id": "anothermodid",
         "version": "0.6.4"
     }
-}
+]
 ```
 
 Upon any of those dependencies getting initialized *(the regular`init()`)*, PolyModLoader will call your mod's `dependencyInit(modDependency)` with the instance of the mod that just got initialized.
