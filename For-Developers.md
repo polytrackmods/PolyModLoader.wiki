@@ -26,7 +26,7 @@ Inside an individual version's root directory, a `manifest.json` should be prese
         "targets": ["0.5.0-beta5"],
         "main": "main.mod.js"
     },
-    "dependencies": {}
+    "dependencies": []
 }
 ```
 "polymod" has to stay as "polymod" and cannot be changed.
@@ -38,7 +38,7 @@ Inside an individual version's root directory, a `manifest.json` should be prese
 - **main**: The main entry point of your mod, should point to a JavaScript file exporting a variable named `polyMod` that is an instance of a class extending PolyMod, but more on that later.
 - **dependencies**: This is where you add your dependencies in the following format:
 ```json
-"dependencies": {
+"dependencies": [
     {
         "id": "examplemod",
         "version": "1.0.0"
@@ -47,7 +47,7 @@ Inside an individual version's root directory, a `manifest.json` should be prese
         "id": "anothermodid",
         "version": "0.6.4"
     }
-}
+]
 ```
 
 You can also have an image (preferably square) named `icon.png` for the mod's icon in the mod list provided by PMLCore.
