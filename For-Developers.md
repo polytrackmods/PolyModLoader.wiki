@@ -123,6 +123,8 @@ There are three different types of mixins represented as `MixinType`:
 - `TAIL`: Code gets inserted at the bottom of the function. (You have to handle the return value if necessary)
 - `OVERRIDE`: Function gets completely replaced by code. (You have to handle the return value if necessary)
 - `INSERT`: Code gets inserted after a given token. **This one works differently, please look below.**
+- `REPLACEBETWEEN`: The code from the function provided replaces the code in between, *inclusive*.
+- `REMOVEBETWEEN`: Same as above, but doesn't take a function and just deletes the code in between.
 
 To use mixins, you'll have to import `MixinType` from `PolyModLoader.js`.
 
