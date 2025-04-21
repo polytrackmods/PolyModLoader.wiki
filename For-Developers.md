@@ -95,7 +95,9 @@ class YourModClass extends PolyMod {
     }
 }
 ```
-Only `init()` comes with an instance of PolyModLoader, so make sure to not lose it.
+Only `init(pml)` comes with an instance of PolyModLoader, so make sure to not lose it.
+
+It is very important to note that `init(pml) {}` ***will not work***. It has to be `init = (pml) => {}` or `init = function(pml){}`.
 
 ## Dependencies
 
