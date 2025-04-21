@@ -133,8 +133,8 @@ To use mixins, you'll have to import `MixinType` from `PolyModLoader.js`.
 ### The methods themselves:
 There are two methods for mixins in `main.bundle.js`:
 ```js
-polyModLoader.registerClassMixin(scope, path, mixinType, accessors, func);
-polyModLoader.registerFuncMixin(path, mixinType, accessors, func);
+polyModLoader.registerClassMixin(scope, path, mixinType, accessors, func, extraOptinonal);
+polyModLoader.registerFuncMixin(path, mixinType, accessors, func, extraOptinonal);
 ```
 The difference between the two of them is that one of them takes a scope,for example `SomeClass.prototype`, and a path, `someFunction`. This example would mix into the function `SomeClass.prototype.someFunction`.
 
@@ -150,10 +150,18 @@ Their values are then added at the end of the function's arguments. If then func
 
 Note that the values of accessors are purely positional and that the names added at the end of your function are yours to choose. 
 
-### For MixinType.INSERT
+### For `MixinType.INSERT`
 Since it's really just inserting your code into the function, there's no need for `accessors`. From this point onwards, consider `accessors` as `token` instead.
 
 `MixinType.INSERT` inserts the code you write in `func` right after the `token` *(reminder that it takes the position of `accessors`)* in the function that you are trying to override.
+
+### For `REPLACEBETWEEN` or `REMOVEBETWEEN`
+
+When using these functions that use two tokens, the arguments `mixinType, accessors, func, extraOptinonal` become `mixinType, firstToken, secondToken, func`
+
+`REMOVEBETWEEN` obviously doesn't use and even ignores the last argument, just using the two tokens.
+
+`REPLACEBETWEEN` takes two tokens and a function, or optionally string.
 
 Registering mixins for `simulation_worker.bundle.js` works the exact same way, but uses `registerSimWorkerClassMixin` and `registerSimWorkerFuncMixin`.
 
