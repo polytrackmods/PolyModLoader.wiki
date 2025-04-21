@@ -125,6 +125,7 @@ There are three different types of mixins represented as `MixinType`:
 - `INSERT`: Code gets inserted after a given token. **This one works differently, please look below.**
 - `REPLACEBETWEEN`: The code from the function provided replaces the code in between, *inclusive*.
 - `REMOVEBETWEEN`: Same as above, but doesn't take a function and just deletes the code in between.
+`HEAD`, `TAIL`, and `OVERRIDE` don't work in sim worker mixins.
 
 To use mixins, you'll have to import `MixinType` from `PolyModLoader.js`.
 
