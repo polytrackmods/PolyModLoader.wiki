@@ -34,3 +34,5 @@ class YourMod extends PolyMod {
     } 
 }
 ```
+
+It is recommended to add any useful function you add into your mod's class so other mods can use them as well.
