@@ -11,4 +11,14 @@ There are multiple types of mixins, each with their own use cases and limitation
 
 There are also some class wide specific mixins
 
-## 
+## The different functions for mixins
+*In case you skipped [Init Functions](https://github.com/polytrackmods/PolyModLoader/wiki/Init-Functions), `pml.function()` is just calling `function()` of a PolyModLoader instance.*
+
+There are quite a few functions for registering mixins:
+- `registerFuncMixin(...)`: Register a mixin on a standalone (out of a class) function in `main.bundle.js`.
+- `registerClassMixin(...)`: Register a mixin on a function inside of a class in `main.bundle.js`.
+- `registerClassWideMixin(...)`: Regsiter a mixin on an entire class in `main.bundle.js (includes constructor!!).
+- `registerSimWorkerFuncMixin(...)`: Register a mixin on a standalone function in `simworker.bundle.js`.
+- `registerSimWorkerClassMixin(...)`: Register a imxin on a function inside of a class in `simworker.bundle.js`.
+
+**IMPORTANT: Class wide mixins and standalone function mixins DO NOT WORK on functions/classes declared with `const`.**
