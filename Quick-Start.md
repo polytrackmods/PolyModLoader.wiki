@@ -75,4 +75,4 @@ This is the most basic form of a mod, literally doing nothing but showing up in 
 
 ## Next Steps:
 
-- add future wiki pages here
+- [Mixins](https://github.com/polytrackmods/PolyModLoader/wiki/Mixins)
