@@ -1,6 +1,6 @@
 #### Why `init()` functions?
 
-Ideally, none of your code actually runs on its own, it's either ran by the mod loader when your mod loads or by the game itself through [mixins](https://github.com/polytrackmods/PolyModLoader/wiki/Mixins). 
+Ideally, none of your code actually runs on its own, it's either ran by the mod loader when your mod loads or by the game itself through [[mixins]]. 
 
 ### The different functions
 Currently, there are three init functions:
