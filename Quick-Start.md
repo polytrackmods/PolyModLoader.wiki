@@ -74,5 +74,5 @@ This is the most basic form of a mod, literally doing nothing but showing up in 
 - **The export *has* to be named polyMod.**
 
 ## Next Steps:
-- Add some [Init Functions](https://github.com/polytrackmods/PolyModLoader/wiki/Init-Functions) to your mod
-- Register some [Mixins](https://github.com/polytrackmods/PolyModLoader/wiki/Mixins)
+- Add some [[Init Functions]] to your mod
+- Register some [[Mixins]]
