@@ -15,7 +15,7 @@ There are also some class wide specific mixins used only in `regsiterClassWideMi
 - ``
 
 ## The different functions for mixins
-*In case you skipped [Init Functions](https://github.com/polytrackmods/PolyModLoader/wiki/Init-Functions), `pml.function()` is just calling `function()` of a PolyModLoader instance.*
+*In case you skipped [[Init Functions]], `pml.function()` is just calling `function()` of a PolyModLoader instance.*
 
 There are quite a few functions for registering mixins:
 - `registerFuncMixin(...)`: Register a mixin on a standalone (out of a class) function in `main.bundle.js`.
