@@ -1,5 +1,21 @@
 ### This page covers how to use mods with the PolyModLoader.
 
+## Installation
+
+There are 2 primary ways to play with PolyModLoader
+
+### Web version
+
+In order to play with PolyModLoader, go to [the github pages site](https://polytrackmods.github.io/PolyModLoader). It is recommended you install the [PolyProxy Mod](https://discord.com/channels/1115776502592708720/1367863285935902852/1367863285935902852) in order to retain full online functions like leaderboards. Info on how to install mods can be found [further down in this wiki page](https://codeberg.org/polytrackmods/PolyModLoader/wiki/For-Users#the-modified-home-menu).
+
+### App version
+
+You can also download a modified version of the PolyTrack app version from the [releases tab](https://codeberg.org/polytrackmods/PolyModLoader/releases). Just grab the zip file for your system. Note that unlike the web version, the app version does not automatically update, so remember to check the releases tab once in a while for new releases.
+
+### (Deprecated) Userscript
+
+If you are using a Userscript manager like Tampermonkey, you can use the [PolyModLoader userscript](https://greasyfork.org/en/scripts/532371-polymodloader) to play with PolyModLoader on the official kodub website. Note that this is very buggy and playing on the newer web version is recommended.
+
 The PolyModLoader itself is intentionally made very barebones, doing literally nothing by itself. Therefore, most of these features are actually part of a separete mod called PMLCore.
 
 ## Interface
