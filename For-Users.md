@@ -14,7 +14,9 @@ You can also download a modified version of the PolyTrack app version from the [
 
 ### (Deprecated) Userscript
 
-If you are using a Userscript manager like Tampermonkey, you can use the [PolyModLoader userscript](https://greasyfork.org/en/scripts/532371-polymodloader) to play with PolyModLoader on the official kodub website. Note that this is very buggy and playing on the newer web version is recommended.
+If you are using a Userscript manager like Tampermonkey, you can use the [PolyModLoader userscript](https://greasyfork.org/en/scripts/532371-polymodloader) to play with PolyModLoader on the official kodub website. Note that this is very buggy and playing on the newer web version is recommended.  
+
+## PolyModLoader
 
 The PolyModLoader itself is intentionally made very barebones, doing literally nothing by itself. Therefore, most of these features are actually part of a separete mod called PMLCore.
 
