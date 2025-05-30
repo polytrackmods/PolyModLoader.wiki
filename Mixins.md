@@ -89,5 +89,5 @@ Usage:
 ```js
 pml.registerClassWideMixin(path: String, MixinType.CLASS..., firstToken: String, secondTokenOrFunction: String | Function, functionOptional: Function)
 ```
-Basically everything from the section above applies, so you can read that for the parameters.  
+Basically everything from the section above applies **except that the class name doesn't include `.prototype`**, so you can read that for the parameters.  
 You can in theory use this for individual functions, but getting a unique token might be a little more complicated.
