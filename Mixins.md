@@ -12,7 +12,7 @@ There are multiple types of mixins, each with their own use cases and limitation
 There are also some class wide specific mixins used only in `regsiterClassWideMixin(...)`:
 - `CLASSINSERT`: Insert but class
 - `CLASSREPLACE`: Replace Between but class
-- ``
+- `CLASSREMOVE`: Remove Between but class
 
 ## The different functions for mixins
 *In case you skipped [[Init Functions]], `pml.function()` is just calling `function()` of a PolyModLoader instance.*
@@ -26,6 +26,35 @@ There are quite a few functions for registering mixins:
 
 **IMPORTANT: Class wide mixins and standalone function mixins DO NOT WORK on functions/classes declared with `const`.**
 
+It is almost 100% necessary to add `.prototype` to the class name (the `scope` parameter) when using registerClassMixin and it's simulation worker equivalent.
+
 ## `HEAD` / `TAIL` / `OVERRIDE`
 
-These are primitive-ish mixin types
+These are primitive-ish mixin types and I really recommend using the other ones since these have limitations.  
+The biggest one being that there can only be one mixin per function because of the way they work.
+
+They are so deprecated that they don't work in simulation worker functions.
+
+### Usage:
+Individual function:
+```js
+pml.registerFuncMixin(path: string, MixinType.HEAD/TAIL/OVERRIDE, accessors: Array<string>, func: Function)
+```
+Function in a class:
+```js
+pml.registerClassMixin(scope:string, path: string, MixinType.HEAD/TAIL/OVERRIDE, accessors: Array<string>, func: Function)
+```
+The parameters are all fairly self explanatory except for `accessors`. This parameter is the second reason why I really don't recommend using these.
+
+Any variables you want to access that require the scope of the function you're overriding need to be entered in there. For example, if you want to access a 'private' variable named `rD`, your accessors would look like this:
+```js
+[`ww(this, rD, "f")`] // ww is the private field getter, "f" means "field"
+```
+To access the return value, each element of the `accessors` array will be appended to you function's arguments.
+```js
+(e, t, i, rDprivate) => { // (e, t, i) are the arguments from the mixined function, rDprivate is the return value for ww(this, rD, "f")
+
+}
+```
+If something isn't working, don't bother contacting me on Discord since I'll just tell you to use the more supported mixin type.
+## `INSERT` / `REMOVEBETWEEN` / `REPLACEBETWEEN`
