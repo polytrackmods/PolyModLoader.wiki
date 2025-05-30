@@ -82,3 +82,12 @@ If you do need that though, you can use `ActivePolyModLoader.getMod("<your mod i
 
 Tokens can contain new lines by pressing enter *(NOT with `\n`)*. This is more easily done by directly copying multiple lines of code from the `main.bundle.js`.  
 **Behaviour of mixins with ambiguous tokens haven't been tested so if your mixin isn't working as expected and you have `);` as your token, that's most likely the problem.**
+### Class Wide Mixins (`CLASS(INSERT/REPLACE/REMOVE)`)
+Class wide mixins use their own MixinTypes, although they are effectively the same thing. These are really useful to be able to change stuff in constructors primarily.
+
+Usage:
+```js
+pml.registerClassWideMixin(path: String, MixinType.CLASS..., firstToken: String, secondTokenOrFunction: String | Function, functionOptional: Function)
+```
+Basically everything from the section above applies, so you can read that for the parameters.  
+You can in theory use this for individual functions, but getting a unique token might be a little more complicated.
