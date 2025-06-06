@@ -7,7 +7,7 @@ To register a sound, use `pml.soundManager.registerSound` like this:
 ```js
 pml.soundManager.registerSound(name, url);
 ```
-`name` is the name of the sound
+`name` is the name of the sound  
 `url` is the url to the audio file, please make sure to not use relative links, as some devices do not support these
 
 ## Playing Audio
