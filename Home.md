@@ -8,3 +8,5 @@ Wiki Pages:
 - [[Init Functions]]
 - [[Mixins]]
 - [[Audio]]
+- [[Blocks]]
+- [Custom Keybinds and Settings](Custom-Keybinds-and-Settings.md)
