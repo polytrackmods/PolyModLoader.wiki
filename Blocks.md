@@ -29,5 +29,5 @@ pml.editorExtras.registerBlock(id, categoryId, checksum, sceneName, modelName, o
 ![Scene Name](scene_name.png)<br>
 `modelName` is the name of the object in the scene which should be used as the block's model<br>
 `offsetSpace` contains the space the block takes up in the editor (purely for overlap detection purposes) and the offset of the block in this format:  
-`[[spaceX, spaceY, spaxeZ],[offsetX, offsetY,offsetZ]]`
+`[[spaceX, spaceY, spaxeZ],[offsetX, offsetY,offsetZ]]`  
 `extraSettings` is optional. Putting `{ ignoreOnExport: true }` here will cause the block to be ignored on export. This can be used for several purposes, like the copy and paste pillars in the advanced PolyEditor mod.
