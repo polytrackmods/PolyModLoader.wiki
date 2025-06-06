@@ -65,7 +65,7 @@ pml.registerBindCategory("<category name>");
 ```
 Adding a keybind:
 ```js
-pml.registerKeybind("<name>", "<unique id>", "<keyboard event (ex: keydown, keyup, etc.)>", "<defaultBind (ex: KeyW, ArrowRight...)>", "<second bind (optional)", callBackFunc = (event) => {});
+pml.registerKeybind("<name>", "<unique id>", "<keyboard event (ex: keydown, keyup, etc.)>", "<defaultBind (ex: KeyW, ArrowRight...)>", "<second bind (optional)>", callBackFunc = (event) => {});
 ```
 The callback doesn't care what state the game is in, you will always receive it. It is your job to determine if the user is in the right context and call `event.preventDefault()` if needed.
 
