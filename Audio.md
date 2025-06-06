@@ -2,7 +2,7 @@
 You can add audio to be played using PolyTrack's sound manager using PolyModLoader
 
 ## Registering Audio
-In order to play a sound, you have to register it first.
+In order to play a sound, you have to register it first. This has to be done in postInit, not init.  
 To register a sound, use `pml.soundManager.registerSound` like this:
 ```js
 pml.soundManager.registerSound(name, url);
