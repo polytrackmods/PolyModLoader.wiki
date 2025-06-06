@@ -15,5 +15,5 @@ After havig registered the Audio, it can be played from within your mod directly
 ```js
 pml.soundManager.playSound(name, volume);
 ```
-`name` is the name given to the sound
+`name` is the name given to the sound  
 `volume` is the volume that the sound should be played at
