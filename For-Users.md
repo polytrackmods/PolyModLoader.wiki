@@ -12,9 +12,6 @@ In order to play with PolyModLoader, go to [the github pages site](https://polyt
 
 You can also download a modified version of the PolyTrack app version from the [releases tab](https://codeberg.org/polytrackmods/PolyModLoader/releases). Just grab the zip file for your system. Note that unlike the web version, the app version does not automatically update, so remember to check the releases tab once in a while for new releases.
 
-### (Deprecated) Userscript
-
-If you are using a Userscript manager like Tampermonkey, you can use the [PolyModLoader userscript](https://greasyfork.org/en/scripts/532371-polymodloader) to play with PolyModLoader on the official kodub website. Note that this is very buggy and playing on the newer web version is recommended.  
 
 ## PolyModLoader
 
