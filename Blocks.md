@@ -20,7 +20,7 @@ pml.editorExtras.registerModel(url);
 ## Registering a block
 Blocks can be registered with `pml.editorExtras.registerBlock`
 ```js
-pml.editorExtras.registerBlock(id, categoryId, checksum, sceneName, modelName, offsetSpace, [extraSettings]);
+pml.editorExtras.registerBlock(id, categoryId, checksum, sceneName, modelName, editorOverlap, [extraSettings]);
 ```
 `id` is the block id<br>
 `categoryId` is the id of the category the block should be registered in<br>
@@ -28,6 +28,5 @@ pml.editorExtras.registerBlock(id, categoryId, checksum, sceneName, modelName, o
 `sceneName` is the name of the scene the object is in in the model, the scene name can be set inside blender as seen in the screenshot below<br>
 ![Scene Name](scene_name.png)<br>
 `modelName` is the name of the object in the scene which should be used as the block's model<br>
-`offsetSpace` contains the space the block takes up in the editor (purely for overlap detection purposes) and the offset of the block in this format:  
-`[[spaceX, spaceY, spaceZ],[offsetX, offsetY,offsetZ]]`  
+`editorOverlap` is a list of pairs of coordinnates that make up the editor collision box of the block for detecting block overlaps. One pair of coordinates looks like this: `[[0,0,0],[1,1,1]]` ( makes a box from 0,0,0 to 1,1,1). I'm still in the process of figuring stuff out for this.
 `extraSettings` is optional. Putting `{ ignoreOnExport: true }` here will cause the block to be ignored on export. This can be used for several purposes, like the copy and paste pillars in the advanced PolyEditor mod.
