@@ -6,11 +6,11 @@ You can create a new block category using `pml.editorExtras.registerCategory`
 ```js
 pml.editorExtras.registerCategory(id, defaultId);
 ```
-`id` is the category id
+`id` is the category id<br>
 `defaultId` is the id of the block to be used as the category icon in the editor sidebar
 
 ## Registering a model
-In order for your blocks to have a custom model, you first have to register the model file which contains the models. Note that image textures are not supported by PolyTrack, only solid colors
+In order for your blocks to have a custom model, you first have to register the model file which contains the models. Note that image textures are not supported by PolyTrack, only solid colors<br>
 You can register a model using `pml.editorExtras.registerModel`
 ```js
 pml.editorExtras.registerModel(url);
