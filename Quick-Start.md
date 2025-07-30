@@ -12,7 +12,8 @@ The folders underneath the mod's root are versions of the mod.
 ```json
 {
     "0.5.0-beta5": "0.3.0",
-    "0.5.0": "0.3.1"
+    "0.5.0": "0.3.1",
+    "0.5.1": "0.3.2"
 }
 ```
 
@@ -58,7 +59,7 @@ Even more optionally, you can have an HTML file called `description.html` that g
 
 Your main mod file *(as pointed by the `main` entry of your `manifest.json`)* would look like this:
 ```js
-import { PolyMod } from "https://pml.orangy.cfd/PolyTrackMods/PolyModLoader/<**put your target polytrack version here**>/PolyModLoader.js";
+import { PolyMod } from "https://pml.crjakob.com/PolyTrackMods/PolyModLoader/<**put your target polytrack version here**>/PolyModLoader.js";
 class YourModClass extends PolyMod {
     
 }
