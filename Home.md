@@ -10,3 +10,4 @@ Wiki Pages:
 - [[Audio]]
 - [[Blocks]]
 - [Custom Keybinds and Settings](Custom-Keybinds-and-Settings.md)
+- [Sharing your mod](Sharing-your-mod.md)
