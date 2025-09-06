@@ -6,7 +6,7 @@ There are 2 primary ways to play with PolyModLoader
 
 ### Web version
 
-In order to play with PolyModLoader, go to [the github pages site](https://polytrackmods.github.io/PolyModLoader). It is recommended you install the [PolyProxy Mod](https://discord.com/channels/1115776502592708720/1367863285935902852/1367863285935902852) in order to retain full online functions like leaderboards. Info on how to install mods can be found [further down in this wiki page](https://codeberg.org/polytrackmods/PolyModLoader/wiki/For-Users#the-modified-home-menu).
+In order to play with PolyModLoader, go to [the PolyModLoader website](https://polytrackmods.codeberg.page/PolyModLoader/@0.5.1). It is recommended you install the [PolyProxy Mod](https://discord.com/channels/1115776502592708720/1367863285935902852/1367863285935902852) in order to retain full online functions like leaderboards. Info on how to install mods can be found [further down in this wiki page](https://codeberg.org/polytrackmods/PolyModLoader/wiki/For-Users#the-modified-home-menu).
 
 ### App version
 
