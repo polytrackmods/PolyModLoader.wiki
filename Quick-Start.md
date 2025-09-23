@@ -59,7 +59,7 @@ Even more optionally, you can have an HTML file called `description.html` that g
 
 Your main mod file *(as pointed by the `main` entry of your `manifest.json`)* would look like this:
 ```js
-import { PolyMod } from "https://pml.crjakob.com/PolyTrackMods/PolyModLoader/<**put your target polytrack version here**>/PolyModLoader.js";
+import { PolyMod } from "https://cdn.polymodloader.com/PolyTrackMods/PolyModLoader/<**put your target polytrack version here**>/PolyModLoader.js";
 class YourModClass extends PolyMod {
     
 }
