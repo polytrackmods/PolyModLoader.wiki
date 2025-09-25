@@ -29,4 +29,15 @@ pml.editorExtras.registerBlock(id, categoryId, checksum, sceneName, modelName, e
 ![Scene Name](scene_name.png)<br>
 `modelName` is the name of the object in the scene which should be used as the block's model<br>
 `editorOverlap` is a list of pairs of coordinnates that make up the editor collision box of the block for detecting block overlaps. One pair of coordinates looks like this: `[[0,0,0],[1,1,1]]` ( makes a box from 0,0,0 to 1,1,1). I'm still in the process of figuring stuff out for this.
-`extraSettings` is optional. Putting `{ ignoreOnExport: true }` here will cause the block to be ignored on export. This can be used for several purposes, like the copy and paste pillars in the advanced PolyEditor mod.
+`extraSettings` is optional. Putting `{ ignoreOnExport: true }` here will cause the block to be ignored on export. This can be used for several purposes, like the copy and paste pillars in the advanced PolyEditor mod.  
+You can also have special setings for checkpoints and finishes. For example, this would be `extraSettings` for the normal road finish:
+```js
+{
+    type: "Finish",
+    center: [0, 2.2, 0],
+    size: [10.5, 3.8, 2]
+}
+```
+This correlates to the image below in blender:
+![{7CD1A314-9A99-4E8F-A051-BBF6667FF4D5}](https://cdn.discordapp.com/attachments/1420768517262938235/1420826114493775932/image.png?ex=68d6ceef&is=68d57d6f&hm=2bcdb463ebcec6d7ebabcc60e835476b16b118b577a527deaa526c192e7719c4&)
+Note that Y and Z are switched and that scale is divided by two.
