@@ -39,5 +39,5 @@ You can also have special setings for checkpoints and finishes. For example, thi
 }
 ```
 This correlates to the image below in blender:
-![{7CD1A314-9A99-4E8F-A051-BBF6667FF4D5}](https://github.com/user-attachments/assets/992ca853-e6d4-43ce-a2b9-c5cd0a2566aa)
+![{7CD1A314-9A99-4E8F-A051-BBF6667FF4D5}](https://github-production-user-asset-6210df.s3.amazonaws.com/86059513/499428112-992ca853-e6d4-43ce-a2b9-c5cd0a2566aa.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20251009%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20251009T153119Z&X-Amz-Expires=300&X-Amz-Signature=bb11d292e12933ac3c79d0196fda586991fb8045e5f46a953dce37e6c252b4d7&X-Amz-SignedHeaders=host)
 Note that Y and Z are switched and that scale is divided by two.
