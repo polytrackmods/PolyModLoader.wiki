@@ -40,7 +40,7 @@ Once clicked, it will either open a screen designed by the developer of the mod 
 
 The arrow buttons are a little special. They move the selected mod up and down the list, changing its priority. Priority matters a lot for technical reasons. A general rule is whichever mod makes the biggest changes should be higher up.
 
-Now, you might have skipped everything past the **Add** button and gotten to this without knowing what anytihng means:
+Now, you might have skipped everything past the **Add** button and gotten to this without knowing what anything means:
 ![{E0D2036F-0B53-4C51-B307-98700F8347D4}](https://github.com/user-attachments/assets/9ae22c64-300f-40d7-9302-54ca859cdd5d)
 
 The mod URL, most likely supplied by whoever's mod you are trying to install, points to the root directory of a mod.
