@@ -28,7 +28,7 @@ For `CUSTOM`, you are going to need some optional options. Those come in this fo
 ]
 ```
 ### Accessing your (and the game's) settings
-Getting a setting's value, yours or the game's, is a sime as:
+Getting a setting's value, yours or the game's, is a simple as:
 ```js
 pml.getSetting("<unique id>")
 ```
