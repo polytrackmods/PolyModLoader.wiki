@@ -10,7 +10,7 @@ pml.registerSettingCategory("<category name>");
 ```
 Then, you can register settings in one simple function: 
 ```js
-pml.registerSetting("<name>", "<unique id>", SettingType.<type>, <default option>, optionalArgs);
+pml.registerSetting("<name>", "<unique id>", SettingType.<type>, <default value>, optionalArgs);
 ```
 * Please note you will have to import `SettingType` from `PolyModLoader.js`.
 ### Types of settings:
@@ -32,7 +32,7 @@ Getting a setting's value, yours or the game's, is a sime as:
 ```js
 pml.getSetting("<unique id>")
 ```
-I don't really know what it returns, just make sure to parse it properly.  
+getSetting returns the string representation of your setting, so make sure to parse it properly if using booleans or sliders.  
 Here are the game's setting IDs
 | Setting ID  | Type  |
 |---------|---------|
