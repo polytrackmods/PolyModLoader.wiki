@@ -19,12 +19,12 @@ pml.registerSetting("<name>", "<unique id>", SettingType.<type>, <default value>
 - `CUSTOM`:  a setting with as many options as you want. *ex: language setting, render scale*
 For `CUSTOM`, you are going to need some optional options. Those come in this format:
 ```js
-[ // optionalArgs takes a list of these
+[ // This is what you would put in optionalArgs if using SettingType.CUSTOM
     {
         title: "<title here>", // what actually shows on the UI
-        value: <value here (stringified)> // the value that your setting has when this option is selected
+        value: "<value here (stringified)>" // the value that getSetting returns when this option is selected
     { ,
-    // add more options at will
+    // add more options at will by duplicating the object above
 ]
 ```
 ### Accessing your (and the game's) settings
