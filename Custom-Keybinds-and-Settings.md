@@ -23,7 +23,7 @@ For `CUSTOM`, you are going to need some optional options. Those come in this fo
     {
         title: "<title here>", // what actually shows on the UI
         value: "<value here (stringified)>" // the value that getSetting returns when this option is selected
-    { ,
+    },
     // add more options at will by duplicating the object above
 ]
 ```
