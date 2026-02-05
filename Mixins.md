@@ -72,7 +72,7 @@ Function in a class
 pml.registerClassMixin(scope: String, path: String, MixinType..., firstToken: String, secondTokenOrFunction: String | Function, functionOptional: Function);
 ```
 
-The parameters are a little less obvious this time around, *(`scope` is the class name and should be followed with `.prototype`)* but still much easier because no more filthy `accesssors`.  
+The parameters are a little less obvious this time around, *(`scope` is the class name and should be followed with `.prototype` if the function is not static)* but still much easier because no more filthy `accesssors`.  
 `firstToken` is always used. It is a string that is part of the function you are trying to mixin into.  
 `secondTokenOrFunction` is used as a token for the `BETWEEN`s, but as a function (or stringified code) for `INSERT`.  
 `functionOptional` is a function used exclusively for the `REPLACEBETWEEN`s and can (and should) be left blank when using `INSERT` or `REMOVEBETWEEN`.  
