@@ -1,0 +1,108 @@
+{
+  "version": "4.2.0",
+  "created": "2026-03-16T19:33:24Z",
+  "files": [
+    {
+      "path": ".nojekyll"
+    },
+    {
+      "path": "404.html"
+    },
+    {
+      "path": "audio/index.html"
+    },
+    {
+      "path": "blocks/index.html"
+    },
+    {
+      "path": "CNAME"
+    },
+    {
+      "path": "custom-keybinds-and-settings/index.html"
+    },
+    {
+      "path": "for-users/index.html"
+    },
+    {
+      "path": "images/add_mod.jpg"
+    },
+    {
+      "path": "images/description_button.jpg"
+    },
+    {
+      "path": "images/home_menu.jpg"
+    },
+    {
+      "path": "images/mod_menu.jpg"
+    },
+    {
+      "path": "images/scene_name.png"
+    },
+    {
+      "path": "index.html"
+    },
+    {
+      "path": "init-functions/index.html"
+    },
+    {
+      "path": "mixins/index.html"
+    },
+    {
+      "path": "package-lock.json"
+    },
+    {
+      "path": "package.json"
+    },
+    {
+      "path": "quick-start/index.html"
+    },
+    {
+      "path": "resources/css/retype.css"
+    },
+    {
+      "path": "resources/fonts/Inter-italic-latin-var.woff2"
+    },
+    {
+      "path": "resources/fonts/Inter-roman-latin-var.woff2"
+    },
+    {
+      "path": "resources/js/config.js"
+    },
+    {
+      "path": "resources/js/lunr.js"
+    },
+    {
+      "path": "resources/js/prism.js"
+    },
+    {
+      "path": "resources/js/retype.js"
+    },
+    {
+      "path": "resources/js/search.json"
+    },
+    {
+      "path": "resources/lunr.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/mermaid.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/prism.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/retype.js.LICENSE.txt"
+    },
+    {
+      "path": "resources/retype.LICENSE.txt"
+    },
+    {
+      "path": "robots.txt"
+    },
+    {
+      "path": "sharing-your-mod/index.html"
+    },
+    {
+      "path": "sitemap.xml.gz"
+    }
+  ]
+}

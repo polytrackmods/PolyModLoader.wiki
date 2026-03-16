@@ -1,0 +1,3 @@
+[submodule ".retype"]
+	path = .retype
+	url = ssh://git@codeberg.org/polytrackmods/pmlwiki.git

@@ -1,0 +1,19 @@
+input: .
+output: .retype
+
+url: wiki.polymodloader.com # Use your website address here
+
+start:
+  # Uncomment the next line to try Retype Pro features
+  # pro: true
+
+branding:
+  title: PolyModLoader wiki
+  label: Docs
+
+links:
+  - text: Getting Started
+    link: https://retype.com/guides/getting-started/
+
+footer:
+  copyright: "&copy; Copyright {{ 2026 }}. All rights reserved."
