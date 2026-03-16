@@ -26,7 +26,7 @@ pml.editorExtras.registerBlock(id, categoryId, checksum, sceneName, modelName, e
 `categoryId` is the id of the category the block should be registered in<br>
 `checksum` is the checksum of the block<br>
 `sceneName` is the name of the scene the object is in in the model, the scene name can be set inside blender as seen in the screenshot below<br>
-![Scene Name](scene_name.png)<br>
+![Scene Name](images/scene_name.png)<br>
 `modelName` is the name of the object in the scene which should be used as the block's model<br>
 `editorOverlap` is a list of pairs of coordinnates that make up the editor collision box of the block for detecting block overlaps. One pair of coordinates looks like this: `[[0,0,0],[1,1,1]]` ( makes a box from 0,0,0 to 1,1,1). I'm still in the process of figuring stuff out for this.
 `extraSettings` is optional. Putting `{ ignoreOnExport: true }` here will cause the block to be ignored on export. This can be used for several purposes, like the copy and paste pillars in the advanced PolyEditor mod.  

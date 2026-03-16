@@ -1,3 +1,13 @@
+# Post-0.6.0
+
+## Preparation
+Make sure you are importing `MixinType` from PolyTypes.js:
+```js
+import { PolyMod, MixinType } from "https://cdn.polymodloader.com/cb/PolyTrackMods/PolyModLoader/<version>/PolyTypes.js";
+```
+
+# Pre-0.6.0
+
 ## The types of mixins
 There are multiple types of mixins, each with their own use cases and limitations:
 - `HEAD`: Add code to run at the top of a function (not really recommended / deprecated)

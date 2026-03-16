@@ -1,4 +1,79 @@
-### This page covers how to make a mod with the PolyModLoader.
+### This page covers how to make a mod with the PolyModLoader. It is split into 2, since the structure changed with 0.6.0
+
+# Post-0.6.0
+
+## The file structure of a mod
+The basic file structure of a mod looks like this:
+```
+exmplemod
+|-- 1.0.0
+|   |-- main.mod.js
+|   `-- version.json
+|-- 1.0.1
+|   |-- main.mod.js
+|   `-- version.json
+`-- manifest.json
+```
+
+**manifest.json** is the mod manifest. It looks like this:
+```json
+{
+    "name": "Example mod",
+    "author": "Jerry",
+    "id": "example mod",
+    "latest": {
+        "0.6.0-beta1": "1.0.0",
+        "0.6.0": "1.0.1"
+    }
+}
+```
+**name**: The name of the mod
+**author**: The mod Author(s)
+**id**: The unique mod id
+**latest**: The latest mod version for each game version
+
+**version.json** contains version-specific data. It looks like this:
+```json
+{
+  "targets": ["0.6.0-beta1", "0.6.0"],
+  "dependencies": [
+    {
+        "id": "pmlapi",
+        "version": "1.0.0"
+    }
+  ],
+  "main": "main.mod.js"
+}
+```
+**targets**: The PolyTrack versions this specific version of the mod supports
+**dependencies**: Other mods this specific version of the mod depends on
+**main**: The name of the mod's main js file
+
+Mods can also include an **icon.png** file as the mod icon that shows up in the mod menu.
+Mods can also include **description.html**, which shows up in the mod menu when the user clicks the **?** on the mod in the mod menu.
+Both of these files are **version-specific**, so they should be included in the version folder
+
+## Setting up a basic mod file
+
+Your main mod file *(as pointed by the `main` entry of your `manifest.json`)* would look like this:
+```js
+import { PolyMod } from "https://cdn.polymodloader.com/cb/PolyTrackMods/PolyModLoader/<version>/PolyTypes.js";
+class YourModClass extends PolyMod {
+    
+}
+
+export let polyMod = new YourModClass();
+```
+
+This is the most basic form of a mod, literally doing nothing but showing up in the mod list. A few things to note:
+- `<target>` *(in the PolyTypes import)* should be replaced with your mod's target PolyTrack version.
+- **The export *has* to be named polyMod.**
+
+## Next Steps:
+- Add some [[Init Functions]] to your mod
+- Register some [[Mixins]]
+
+# Pre-0.6.0
 
 ## The File Structure Of A Mod
 The basic file structure of a mod looks like this: *(although this is two mods)*
