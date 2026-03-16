@@ -1,8 +1,9 @@
 ### This page covers how to make a mod with the PolyModLoader. It is split into 2, since the structure changed with 0.6.0
+# Quick Start
 
-# Post-0.6.0
+## Post-0.6.0
 
-## The file structure of a mod
+### The file structure of a mod
 The basic file structure of a mod looks like this:
 ```
 exmplemod
@@ -57,7 +58,7 @@ Mods can also include an **icon.png** file as the mod icon that shows up in the 
 Mods can also include **description.html**, which shows up in the mod menu when the user clicks the **?** on the mod in the mod menu.
 Both of these files are **version-specific**, so they should be included in the version folder
 
-## Setting up a basic mod file
+### Setting up a basic mod file
 
 Your main mod file *(as pointed by the `main` entry of your `manifest.json`)* would look like this:
 ```ts
@@ -68,19 +69,19 @@ class YourModClass extends PolyMod {
 
 export let polyMod = new YourModClass();
 ```
-## Note the import is `PolyTypes.js` and NOT `PolyModLoader.js`
+**Note the import is `PolyTypes.js` and NOT `PolyModLoader.js`**
 
 This is the most basic form of a mod, literally doing nothing but showing up in the mod list. A few things to note:
 - `<target>` *(in the PolyTypes import)* should be replaced with your mod's target PolyTrack version.
 - **The export *has* to be named polyMod.**
 
-## Next Steps:
+### Next Steps:
 - Add some [Init Functions](./Base-PML/Init-Functions.md) to your mod
 - Register some [Mixins](./Base-PML/Mixins.md)
 
-# Pre-0.6.0
+## Pre-0.6.0
 
-## The File Structure Of A Mod
+### The File Structure Of A Mod
 The basic file structure of a mod looks like this:
 
 ![{16355BFE-B6EB-4274-9BE5-F19994FB3D21}](https://github.com/user-attachments/assets/44b44c62-5b09-4322-9761-d03b4f678139)
@@ -136,7 +137,7 @@ You can also have an image (preferably square) named `icon.png` for the mod's ic
 
 Even more optionally, you can have an HTML file called `description.html` that gets shown to users when clicking the question mark icon.
 
-## Setting up a basic mod file.
+### Setting up a basic mod file.
 
 Your main mod file *(as pointed by the `main` entry of your `manifest.json`)* would look like this:
 ```ts
@@ -155,6 +156,6 @@ This is the most basic form of a mod, literally doing nothing but showing up in 
 - `<target>` *(in the PolyModLoader import)* should be replaced with your mod's target PolyTrack version.
 - **The export *has* to be named polyMod.**
 
-## Next Steps:
+### Next Steps:
 - Add some [Init Functions](./Base-PML/Init-Functions.md) to your mod
 - Register some [Mixins](./Base-PML/Mixins.md)

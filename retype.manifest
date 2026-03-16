@@ -1,6 +1,6 @@
 {
   "version": "4.2.0",
-  "created": "2026-03-16T19:33:24Z",
+  "created": "2026-03-16T20:01:50Z",
   "files": [
     {
       "path": ".nojekyll"
@@ -9,43 +9,81 @@
       "path": "404.html"
     },
     {
-      "path": "audio/index.html"
+      "path": "audio/index.html",
+      "old": true
     },
     {
-      "path": "blocks/index.html"
+      "path": "base-pml\\custom-keybinds-and-settings\\index.html"
+    },
+    {
+      "path": "base-pml\\init-functions\\index.html"
+    },
+    {
+      "path": "base-pml\\mixins\\index.html"
+    },
+    {
+      "path": "blocks/index.html",
+      "old": true
     },
     {
       "path": "CNAME"
     },
     {
-      "path": "custom-keybinds-and-settings/index.html"
+      "path": "custom-keybinds-and-settings/index.html",
+      "old": true
     },
     {
-      "path": "for-users/index.html"
+      "path": "for-users/index.html",
+      "old": true
     },
     {
-      "path": "images/add_mod.jpg"
+      "path": "for-users\\index.html"
     },
     {
-      "path": "images/description_button.jpg"
+      "path": "images/add_mod.jpg",
+      "old": true
     },
     {
-      "path": "images/home_menu.jpg"
+      "path": "images/description_button.jpg",
+      "old": true
     },
     {
-      "path": "images/mod_menu.jpg"
+      "path": "images/home_menu.jpg",
+      "old": true
     },
     {
-      "path": "images/scene_name.png"
+      "path": "images/mod_menu.jpg",
+      "old": true
+    },
+    {
+      "path": "images/scene_name.png",
+      "old": true
+    },
+    {
+      "path": "images\\add_mod.jpg"
+    },
+    {
+      "path": "images\\description_button.jpg"
+    },
+    {
+      "path": "images\\home_menu.jpg"
+    },
+    {
+      "path": "images\\mod_menu.jpg"
+    },
+    {
+      "path": "images\\scene_name.png"
     },
     {
       "path": "index.html"
     },
     {
-      "path": "init-functions/index.html"
+      "path": "init-functions/index.html",
+      "old": true
     },
     {
-      "path": "mixins/index.html"
+      "path": "mixins/index.html",
+      "old": true
     },
     {
       "path": "package-lock.json"
@@ -54,52 +92,118 @@
       "path": "package.json"
     },
     {
-      "path": "quick-start/index.html"
+      "path": "poly-api\\audio\\index.html"
     },
     {
-      "path": "resources/css/retype.css"
+      "path": "poly-api\\blocks\\index.html"
     },
     {
-      "path": "resources/fonts/Inter-italic-latin-var.woff2"
+      "path": "quick-start/index.html",
+      "old": true
     },
     {
-      "path": "resources/fonts/Inter-roman-latin-var.woff2"
+      "path": "quick-start\\index.html"
     },
     {
-      "path": "resources/js/config.js"
+      "path": "resources/css/retype.css",
+      "old": true
     },
     {
-      "path": "resources/js/lunr.js"
+      "path": "resources/fonts/Inter-italic-latin-var.woff2",
+      "old": true
     },
     {
-      "path": "resources/js/prism.js"
+      "path": "resources/fonts/Inter-roman-latin-var.woff2",
+      "old": true
     },
     {
-      "path": "resources/js/retype.js"
+      "path": "resources/js/config.js",
+      "old": true
     },
     {
-      "path": "resources/js/search.json"
+      "path": "resources/js/lunr.js",
+      "old": true
     },
     {
-      "path": "resources/lunr.js.LICENSE.txt"
+      "path": "resources/js/prism.js",
+      "old": true
     },
     {
-      "path": "resources/mermaid.js.LICENSE.txt"
+      "path": "resources/js/retype.js",
+      "old": true
     },
     {
-      "path": "resources/prism.js.LICENSE.txt"
+      "path": "resources/js/search.json",
+      "old": true
     },
     {
-      "path": "resources/retype.js.LICENSE.txt"
+      "path": "resources/lunr.js.LICENSE.txt",
+      "old": true
     },
     {
-      "path": "resources/retype.LICENSE.txt"
+      "path": "resources/mermaid.js.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources/prism.js.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources/retype.js.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources/retype.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources\\css\\retype.css"
+    },
+    {
+      "path": "resources\\fonts\\Inter-italic-latin-var.woff2"
+    },
+    {
+      "path": "resources\\fonts\\Inter-roman-latin-var.woff2"
+    },
+    {
+      "path": "resources\\js\\config.js"
+    },
+    {
+      "path": "resources\\js\\lunr.js"
+    },
+    {
+      "path": "resources\\js\\prism.js"
+    },
+    {
+      "path": "resources\\js\\retype.js"
+    },
+    {
+      "path": "resources\\js\\search.json"
+    },
+    {
+      "path": "resources\\lunr.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\mermaid.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\prism.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\retype.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\retype.LICENSE.txt"
     },
     {
       "path": "robots.txt"
     },
     {
-      "path": "sharing-your-mod/index.html"
+      "path": "sharing-your-mod/index.html",
+      "old": true
+    },
+    {
+      "path": "sharing-your-mod\\index.html"
     },
     {
       "path": "sitemap.xml.gz"

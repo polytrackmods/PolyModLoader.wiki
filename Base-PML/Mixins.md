@@ -1,6 +1,7 @@
-# Post-0.6.0
+# Mixins
+## Post-0.6.0
 
-## Preparation
+### Preparation
 Make sure you are importing `MixinType` from PolyTypes.js:
 ```js
 import { PolyMod, MixinType } from "https://cdn.polymodloader.com/cb/PolyTrackMods/PolyModLoader/<version>/PolyTypes.js";
@@ -10,7 +11,7 @@ The deprecated `MixinType`s from pre-0.6 have been entirely removed, left with o
 - `REPLACEBETWEEN`: Replaces code with some other code between two given tokens.
 - `REMOVEBETWEEN`: Removes code between twp given tokens.
 
-## Mixin Types
+### Mixin Types
 
 Every type of mixin in some way uses the `MixinArgs` type:  
 For `INSERT`:
@@ -41,7 +42,7 @@ type MixinToken: {
 ```
 `token` is simply the string to look for, and `occ` is the nth occurrence to look for. For example, `{ token: "));", occ: 4}` represent the 4th appearance of the token `));`.
 
-## Mixin Functions
+### Mixin Functions
 There exists multiple functions that can be called to register mixins:
 ```ts
 // Class / funcs in main.bundle.js
@@ -57,14 +58,14 @@ registerSimWorkerFuncMixin(path: string, mixinArg: MixinArgs): void;
 registerGlobalMixin(mixinArg: MixinArgs): void;
 registerChunkMixin(bundleName: string, mixinArg: MixinArgs): void;
 ```
-### A few things to note:
+**A few things to note:**
 - Because of bundling changes in PolyTrack 0.6.0, class/classwide and func mixins don't work on a considerable about of classes (notably Three.js related), which makes global mixins the only option for those classes.
 - Another change brought to 0.6.0 was the separation of the editor and garage code into their own separate webpack chunks, thus the need for chunk mixins. 
 
 
-# Pre-0.6.0
+## Pre-0.6.0
 
-## The types of mixins
+### The types of mixins
 There are multiple types of mixins, each with their own use cases and limitations:
 - `HEAD`: Add code to run at the top of a function (not really recommended / deprecated)
 - `TAIL`: Add code to run at the end of a function (not really recommended / deprecated)
@@ -82,7 +83,7 @@ There are also some class wide specific mixins used only in `regsiterClassWideMi
 
 All of these are accessed through the `MixinType` enum, like `MixinType.INSERT`.
 
-## The different functions for mixins
+### The different functions for mixins
 *In case you skipped [[Init Functions]], `pml.function()` is just calling `function()` of a PolyModLoader instance.*
 
 There are quite a few functions for registering mixins:
@@ -96,7 +97,7 @@ There are quite a few functions for registering mixins:
 
 It is almost 100% necessary to add `.prototype` to the class name (the `scope` parameter) when using registerClassMixin and it's simulation worker equivalent.
 
-## `HEAD` / `TAIL` / `OVERRIDE`
+### `HEAD` / `TAIL` / `OVERRIDE`
 
 These are primitive-ish mixin types and I really recommend using the other ones since these have limitations.  
 The biggest one being that there can only be one mixin per function because of the way they work.
@@ -125,7 +126,7 @@ To access the return value, each element of the `accessors` array will be append
 }
 ```
 If something isn't working, don't bother contacting me on Discord since I'll just tell you to use the more supported mixin type.
-## `INSERT` / `REMOVEBETWEEN` / `REPLACEBETWEEN`
+### `INSERT` / `REMOVEBETWEEN` / `REPLACEBETWEEN`
 These are way more useful and these are what you should be using in most scenarios.
 
 ### Usage:
