@@ -1,4 +1,4 @@
-# This wiki is under construction following bin changes to PML. Some information might be outdated
+# This wiki is under construction following big changes to PML. Some information might be outdated
 
 Welcome to the PolyModLoader wiki!
 
