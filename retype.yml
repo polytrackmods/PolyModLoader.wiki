@@ -2,6 +2,7 @@ input: .
 output: .retype
 
 url: wiki.polymodloader.com # Use your website address here
+cname: wiki.polymodloader.com
 
 start:
   # Uncomment the next line to try Retype Pro features
@@ -10,10 +11,18 @@ start:
 branding:
   title: PolyModLoader wiki
   label: Docs
+  logo: images/pmlicon.svg
+  logoDark: images/pmlicon.svg
+  logoAlign: left
 
-links:
-  - text: Getting Started
-    link: https://retype.com/guides/getting-started/
+data:
+  company:
+    name: polytrackmods
+    foundedAt: 2025
+
+favicon:
+  images/pmlicon.svg
+
 
 footer:
   copyright: "&copy; Copyright {{ 2026 }}. All rights reserved."

@@ -9,5 +9,5 @@ To install the mod ingame, you need to use the CDN created by Orangy and CRJakob
 The import link should be formatted as `https://cdn.polymodloader.com/[gh|cb|gl|bb]/<owner>/<repo>/<branch>/[path to folder containing latest.json and version folders]`
 **cb** is for codeberg mods
 **gh** is for github mods
-**gl** is for gitlab(untested)
+**gl** is for gitlab(unteswdted)
 **bb** is for bitbucket(untested)

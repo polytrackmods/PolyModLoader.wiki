@@ -1,3 +1,6 @@
+---
+order:997
+---
 #### Why `init()` functions?
 
 Ideally, none of your code actually runs on its own, it's either ran by the mod loader when your mod loads or by the game itself through [[mixins|Mixins]]. 

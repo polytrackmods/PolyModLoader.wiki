@@ -1,3 +1,6 @@
+---
+order:999
+---
 ### This page covers how to use mods with the PolyModLoader.
 
 ## Installation

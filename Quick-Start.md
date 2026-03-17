@@ -1,4 +1,7 @@
-### This page covers how to make a mod with the PolyModLoader. It is split into 2, since the structure changed with 0.6.0
+---
+order:998
+---
+### This page covers how to make a mod with PolyModLoader. It is split into 2, since the structure changed with 0.6.0
 # Quick Start
 
 ## Post-0.6.0

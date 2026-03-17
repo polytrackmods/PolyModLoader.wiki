@@ -1,3 +1,6 @@
+---
+order:995
+---
 PolyModLoader has a few built in functions to make it easier for mod makers to add their own settings and keybinds to the base game.  
 **NOTE: all these calls are *positional*, meaning the way it looks depends on the order they are called.**
 
