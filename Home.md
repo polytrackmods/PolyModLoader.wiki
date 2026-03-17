@@ -1,7 +1,8 @@
 ---
 order:1000
 ---
-# This wiki is under construction following big changes to PML. Some information might be outdated
+# Home
+### This wiki is under construction following big changes to PML. Some information might be outdated
 
 Welcome to the PolyModLoader wiki!
 
